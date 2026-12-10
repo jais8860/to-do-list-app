@@ -8,7 +8,7 @@
 
 body {
   font-family: 'Poppins', sans-serif;
-  background: linear-gradient(135deg, #eee9ff, #f8f6ff);
+  background: linear-gradient(135deg, #eaf3ff, #f5f9ff);
   min-height: 100vh;
   color: #29243d;
 }
@@ -34,11 +34,11 @@ body {
 .header h1 {
   font-size: 34px;
   font-weight: 800;
-  color: #4b35a5;
+  color: #2456a6;
 }
 
 .header p {
-  color: #827995;
+  color: #71839e;
   font-size: 14px;
   margin-top: 8px;
 }
@@ -56,8 +56,8 @@ body {
   background: #ffffff;
   padding: 25px;
   border-radius: 18px;
-  box-shadow: 0 5px 20px rgba(80, 60, 140, 0.08);
-  border: 1px solid #eee9ff;
+  box-shadow: 0 5px 20px rgba(40, 90, 160, 0.08);
+  border: 1px solid #e1edff;
   color: #29243d !important;
   transition: 0.3s;
 }
@@ -70,7 +70,7 @@ body {
   display: block;
   font-size: 14px;
   font-weight: 500;
-  color: #51496a !important;
+  color: #405575 !important;
 }
 
 .stat-card h2 {
@@ -82,7 +82,7 @@ body {
 
 .stat-card small {
   display: block;
-  color: #827995 !important;
+  color: #71839e !important;
   margin-top: 5px;
   font-size: 12px;
 }
@@ -94,14 +94,14 @@ body {
   padding: 25px;
   border-radius: 18px;
   margin-bottom: 25px;
-  box-shadow: 0 5px 20px rgba(80, 60, 140, 0.06);
+  box-shadow: 0 5px 20px rgba(40, 90, 160, 0.06);
 }
 
 .progress-header {
   display: flex;
   justify-content: space-between;
   margin-bottom: 12px;
-  color: #51496a;
+  color: #405575;
   font-size: 14px;
   font-weight: 600;
 }
@@ -109,14 +109,14 @@ body {
 .progress-bar {
   width: 100%;
   height: 12px;
-  background: #eee9ff;
+  background: #e5efff;
   border-radius: 20px;
   overflow: hidden;
 }
 
 .progress-fill {
   height: 100%;
-  background: linear-gradient(90deg, #7554d8, #a58af5);
+  background: linear-gradient(90deg, #3478d4, #75b4ff);
   border-radius: 20px;
   transition: width 0.4s ease;
 }
@@ -130,41 +130,41 @@ body {
   padding: 20px;
   border-radius: 18px;
   margin-bottom: 25px;
-  box-shadow: 0 5px 20px rgba(80, 60, 140, 0.06);
+  box-shadow: 0 5px 20px rgba(40, 90, 160, 0.06);
 }
 
 .input-section input {
   flex: 1;
   min-width: 0;
   padding: 14px;
-  border: 1px solid #e3dcf8;
+  border: 1px solid #d7e5fa;
   border-radius: 10px;
   outline: none;
   font-family: 'Poppins', sans-serif;
   font-size: 14px;
-  background: #faf9ff;
+  background: #f7faff;
   color: #29243d !important;
 }
 
 .input-section input::placeholder {
-  color: #a09bae !important;
+  color: #9aaac0 !important;
   opacity: 1;
 }
 
 .input-section input[type="date"] {
-  color: #51496a !important;
+  color: #405575 !important;
 }
 
 .input-section input:focus {
-  border-color: #8062dc;
-  box-shadow: 0 0 0 3px rgba(128, 98, 220, 0.12);
+  border-color: #4789dc;
+  box-shadow: 0 0 0 3px rgba(71, 137, 220, 0.12);
 }
 
 .input-section button {
   padding: 14px 25px;
   border: none;
   border-radius: 10px;
-  background: linear-gradient(135deg, #7052cf, #9678ed);
+  background: linear-gradient(135deg, #3478d4, #609ce9);
   color: white;
   font-family: 'Poppins', sans-serif;
   font-weight: 600;
@@ -174,7 +174,7 @@ body {
 
 .input-section button:hover {
   transform: translateY(-2px);
-  box-shadow: 0 5px 15px rgba(112, 82, 207, 0.25);
+  box-shadow: 0 5px 15px rgba(52, 120, 212, 0.25);
 }
 
 /* Filter Section */
@@ -197,10 +197,10 @@ body {
 .filters button,
 .clear-btn {
   padding: 9px 18px;
-  border: 1px solid #e3dcf8;
+  border: 1px solid #d7e5fa;
   border-radius: 20px;
   background: #ffffff;
-  color: #51496a;
+  color: #405575;
   font-family: 'Poppins', sans-serif;
   font-size: 13px;
   cursor: pointer;
@@ -208,14 +208,14 @@ body {
 }
 
 .filters button.active {
-  background: #7052cf;
+  background: #3478d4;
   color: #ffffff;
-  border-color: #7052cf;
+  border-color: #3478d4;
 }
 
 .filters button:hover {
-  background: #eee9ff;
-  color: #4b35a5;
+  background: #e5efff;
+  color: #2456a6;
 }
 
 .clear-btn {
@@ -242,20 +242,20 @@ body {
   background: #ffffff;
   padding: 20px;
   border-radius: 15px;
-  border: 1px solid #eee9ff;
-  box-shadow: 0 4px 15px rgba(80, 60, 140, 0.05);
+  border: 1px solid #e1edff;
+  box-shadow: 0 4px 15px rgba(40, 90, 160, 0.05);
   transition: 0.3s;
 }
 
 .task-card:hover {
   transform: translateY(-2px);
-  box-shadow: 0 7px 20px rgba(80, 60, 140, 0.1);
+  box-shadow: 0 7px 20px rgba(40, 90, 160, 0.1);
 }
 
 .task-card input[type="checkbox"] {
   width: 19px;
   height: 19px;
-  accent-color: #7052cf;
+  accent-color: #3478d4;
   cursor: pointer;
 }
 
@@ -273,7 +273,7 @@ body {
 
 .task-content p {
   font-size: 12px;
-  color: #9289a5;
+  color: #8999b0;
   margin-top: 5px;
 }
 
@@ -306,8 +306,8 @@ body {
 }
 
 .edit-btn {
-  background: #eee9ff;
-  color: #7052cf;
+  background: #e5efff;
+  color: #3478d4;
 }
 
 .delete-btn {
@@ -316,7 +316,7 @@ body {
 }
 
 .edit-btn:hover {
-  background: #ded4ff;
+  background: #cfe2ff;
 }
 
 .delete-btn:hover {
@@ -330,11 +330,11 @@ body {
   padding: 45px 20px;
   background: #ffffff;
   border-radius: 18px;
-  color: #827995;
+  color: #71839e;
 }
 
 .empty-state h3 {
-  color: #51496a;
+  color: #405575;
   margin-bottom: 8px;
 }
 
@@ -347,7 +347,7 @@ body {
 .footer {
   text-align: center;
   margin-top: 35px;
-  color: #a09bae;
+  color: #9aaac0;
   font-size: 12px;
 }
 
